@@ -14,15 +14,15 @@ x install twig
 
 ## Code insight
 
-Total: **9,427** lines of code across **66** files in the top 5 languages.
+Total: **6,740** lines of code across **54** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,026 | 177 | 443 | 46 |
-| Json | 1,499 | 0 | 0 | 7 |
-| Css | 392 | 1 | 0 | 3 |
-| TypeScript | 325 | 5 | 0 | 9 |
-| Tsx | 282 | 8 | 5 | 1 |
+| Rust | 5,922 | 177 | 445 | 45 |
+| Json | 202 | 0 | 0 | 4 |
+| PowerShell | 170 | 12 | 2 | 2 |
+| Yaml | 124 | 0 | 0 | 1 |
+| Python | 118 | 0 | 3 | 2 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **9,427** lines of code across **66** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.2.0` (2026-10-08)
-- **Last commit**: 2026-10-08
+- **Last commit**: 2026-12-16
 - **Assets in release**: 15
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **9,427** lines of code across **66** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 6 · **Commits**: 89
+- **Releases**: 10 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 6 · **Commits**: 92
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 2 | 5 | 0 | 0 | 0 | 5 |
-| last180d | 2026-06-18 | 3 | 6 | 0 | 0 | 4 | 54 |
-| 360d | 2025-12-20 | 6 | 19 | 0 | 0 | 5 | 56 |
-| last720d | 2024-12-25 | 10 | 49 | 0 | 6 | 6 | 89 |
+| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-17 | 2 | 5 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-19 | 3 | 6 | 0 | 0 | 4 | 57 |
+| 360d | 2025-12-21 | 6 | 19 | 0 | 0 | 5 | 59 |
+| last720d | 2024-12-26 | 10 | 49 | 0 | 6 | 6 | 92 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for twig lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:21:20Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:41:44Z._
