@@ -32,9 +32,9 @@ Total: **6,740** lines of code across **54** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v3.2.0` (2026-10-08)
+- **Latest**: `v3.3.0` (2026-12-16)
 - **Last commit**: 2026-12-16
-- **Assets in release**: 15
+- **Assets in release**: 16
 
 ## Popularity
 
@@ -42,38 +42,39 @@ Total: **6,740** lines of code across **54** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 10 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 6 · **Commits**: 92
+- **Releases**: 11 · **Merged PRs**: 49 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 6 · **Commits**: 92
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 0 | 3 |
-| 90d | 2026-09-17 | 2 | 5 | 0 | 0 | 0 | 8 |
-| last180d | 2026-06-19 | 3 | 6 | 0 | 0 | 4 | 57 |
-| 360d | 2025-12-21 | 6 | 19 | 0 | 0 | 5 | 59 |
-| last720d | 2024-12-26 | 10 | 49 | 0 | 6 | 6 | 92 |
+| 30d | 2026-11-17 | 1 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-18 | 1 | 0 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-18 | 3 | 5 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-20 | 4 | 6 | 0 | 0 | 4 | 57 |
+| 360d | 2025-12-22 | 7 | 14 | 0 | 0 | 5 | 59 |
+| last720d | 2024-12-27 | 11 | 49 | 0 | 6 | 6 | 92 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [twig-aarch64-apple-darwin.build.txt](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-aarch64-apple-darwin.build.txt) | 1.0 KiB | `native/darwin/arm64` |
-| [twig-aarch64-apple-darwin.tar.gz](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-aarch64-apple-darwin.tar.gz) | 2.1 MiB | `native/darwin/arm64` |
-| [twig-aarch64-apple-darwin.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-aarch64-apple-darwin.tar.gz.sha256) | 99 B | `native/darwin/arm64` |
-| [twig-aarch64-unknown-linux-gnu.build.txt](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-aarch64-unknown-linux-gnu.build.txt) | 437 B | `native/linux/arm64/glibc` |
-| [twig-aarch64-unknown-linux-gnu.tar.gz](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-aarch64-unknown-linux-gnu.tar.gz) | 2.2 MiB | `native/linux/arm64/glibc` |
-| [twig-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-aarch64-unknown-linux-gnu.tar.gz.sha256) | 104 B | `native/linux/arm64/glibc` |
-| [twig-x86_64-apple-darwin.build.txt](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-apple-darwin.build.txt) | 1.0 KiB | `native/darwin/x64` |
-| [twig-x86_64-apple-darwin.tar.gz](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-apple-darwin.tar.gz) | 2.3 MiB | `native/darwin/x64` |
-| [twig-x86_64-apple-darwin.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-apple-darwin.tar.gz.sha256) | 98 B | `native/darwin/x64` |
-| [twig-x86_64-pc-windows-msvc.build.txt](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-pc-windows-msvc.build.txt) | 295 B | `native/win/x64` |
-| [twig-x86_64-pc-windows-msvc.tar.gz](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-pc-windows-msvc.tar.gz) | 2.2 MiB | `native/win/x64` |
-| [twig-x86_64-pc-windows-msvc.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-pc-windows-msvc.tar.gz.sha256) | 101 B | `native/win/x64` |
-| [twig-x86_64-unknown-linux-gnu.build.txt](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-unknown-linux-gnu.build.txt) | 727 B | `native/linux/x64/glibc` |
-| [twig-x86_64-unknown-linux-gnu.tar.gz](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-unknown-linux-gnu.tar.gz) | 2.5 MiB | `native/linux/x64/glibc` |
-| [twig-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.2.0/twig-x86_64-unknown-linux-gnu.tar.gz.sha256) | 103 B | `native/linux/x64/glibc` |
+| [release.txt](https://github.com/workdone0/twig/releases/download/v3.3.0/release.txt) | 1.1 KiB | `other` |
+| [twig-aarch64-apple-darwin.build.txt](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-apple-darwin.build.txt) | 1.0 KiB | `native/darwin/arm64` |
+| [twig-aarch64-apple-darwin.tar.gz](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-apple-darwin.tar.gz) | 2.1 MiB | `native/darwin/arm64` |
+| [twig-aarch64-apple-darwin.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-apple-darwin.tar.gz.sha256) | 99 B | `native/darwin/arm64` |
+| [twig-aarch64-unknown-linux-gnu.build.txt](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-unknown-linux-gnu.build.txt) | 438 B | `native/linux/arm64/glibc` |
+| [twig-aarch64-unknown-linux-gnu.tar.gz](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-unknown-linux-gnu.tar.gz) | 2.2 MiB | `native/linux/arm64/glibc` |
+| [twig-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-unknown-linux-gnu.tar.gz.sha256) | 104 B | `native/linux/arm64/glibc` |
+| [twig-x86_64-apple-darwin.build.txt](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-apple-darwin.build.txt) | 1.0 KiB | `native/darwin/x64` |
+| [twig-x86_64-apple-darwin.tar.gz](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-apple-darwin.tar.gz) | 2.3 MiB | `native/darwin/x64` |
+| [twig-x86_64-apple-darwin.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-apple-darwin.tar.gz.sha256) | 98 B | `native/darwin/x64` |
+| [twig-x86_64-pc-windows-msvc.build.txt](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-pc-windows-msvc.build.txt) | 296 B | `native/win/x64` |
+| [twig-x86_64-pc-windows-msvc.tar.gz](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-pc-windows-msvc.tar.gz) | 2.2 MiB | `native/win/x64` |
+| [twig-x86_64-pc-windows-msvc.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-pc-windows-msvc.tar.gz.sha256) | 101 B | `native/win/x64` |
+| [twig-x86_64-unknown-linux-gnu.build.txt](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-unknown-linux-gnu.build.txt) | 728 B | `native/linux/x64/glibc` |
+| [twig-x86_64-unknown-linux-gnu.tar.gz](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-unknown-linux-gnu.tar.gz) | 2.5 MiB | `native/linux/x64/glibc` |
+| [twig-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-unknown-linux-gnu.tar.gz.sha256) | 103 B | `native/linux/x64/glibc` |
 
 ## Improve this data
 
@@ -84,4 +85,4 @@ Install metadata for twig lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:41:44Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T05:37:23Z._
