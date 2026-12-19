@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1055,
       "digest": "sha256:77966b06a695857c4a78acd13d70919c1137df70c6245fd5c67c6b939cd5929e",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-16T15:21:52Z",
       "updated_at": "2026-12-16T15:21:52Z",
       "browser_download_url": "https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-apple-darwin.build.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 438,
       "digest": "sha256:a8a2a8411eb4efd03b7ee9b23c8fb02b7261725f3c1809204df100d98b78cbea",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-16T15:21:52Z",
       "updated_at": "2026-12-16T15:21:52Z",
       "browser_download_url": "https://github.com/workdone0/twig/releases/download/v3.3.0/twig-aarch64-unknown-linux-gnu.build.txt"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1052,
       "digest": "sha256:1dc15a2d6172304d44256c2c60ff91af7cdae4f4bf650694ea510970c1076340",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-16T15:21:53Z",
       "updated_at": "2026-12-16T15:21:53Z",
       "browser_download_url": "https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-apple-darwin.build.txt"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2583815,
       "digest": "sha256:6396a3491ec78ed37ba199ce16833a302f0de79c6c947c16234ce2e1072b4bcb",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-16T15:21:55Z",
       "updated_at": "2026-12-16T15:21:56Z",
       "browser_download_url": "https://github.com/workdone0/twig/releases/download/v3.3.0/twig-x86_64-unknown-linux-gnu.tar.gz"
