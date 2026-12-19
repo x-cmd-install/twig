@@ -12,18 +12,6 @@ Terminal-based JSON & YAML viewer (TUI) for exploring and searching large files 
 x install twig
 ```
 
-## Code insight
-
-Total: **6,740** lines of code across **54** files in the top 5 languages.
-
-| Language | Code | Comments | Blanks | Files |
-|----------|-----:|---------:|-------:|------:|
-| Rust | 5,922 | 177 | 445 | 45 |
-| Json | 202 | 0 | 0 | 4 |
-| PowerShell | 170 | 12 | 2 | 2 |
-| Yaml | 124 | 0 | 0 | 1 |
-| Python | 118 | 0 | 3 | 2 |
-
 ## Source
 
 - **Upstream**: <https://github.com/workdone0/twig>
@@ -48,12 +36,12 @@ Total: **6,740** lines of code across **54** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 0 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-19 | 1 | 0 | 0 | 0 | 0 | 3 |
-| 90d | 2026-09-19 | 3 | 5 | 0 | 0 | 0 | 8 |
-| last180d | 2026-06-21 | 4 | 6 | 0 | 0 | 4 | 57 |
-| 360d | 2025-12-23 | 6 | 9 | 0 | 0 | 5 | 59 |
-| last720d | 2024-12-28 | 11 | 49 | 0 | 6 | 6 | 92 |
+| 30d | 2026-11-19 | 1 | 0 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-20 | 1 | 0 | 0 | 0 | 0 | 3 |
+| 90d | 2026-09-20 | 3 | 5 | 0 | 0 | 0 | 8 |
+| last180d | 2026-06-22 | 4 | 6 | 0 | 0 | 4 | 57 |
+| 360d | 2025-12-24 | 5 | 8 | 0 | 0 | 5 | 59 |
+| last720d | 2024-12-29 | 11 | 49 | 0 | 6 | 6 | 92 |
 
 ## Release assets
 
@@ -85,4 +73,4 @@ Install metadata for twig lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:58:42Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:52:10Z._
